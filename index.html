@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¡Aguas con el Agua!</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'Roboto', sans-serif; margin:0; padding:0; background: linear-gradient(120deg,#c0f0ff,#f0f8ff); color:#111; transition:0.5s;}
+  header { background:#00aaff; color:white; padding:20px; text-align:center; box-shadow:0 4px 10px rgba(0,0,0,0.1); position:sticky; top:0; z-index:100;}
+  header h1{margin:0; font-family:'Poppins',sans-serif;font-size:1.8rem;}
+  header p{margin:4px 0 0;font-size:0.95rem;}
+  nav { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin:12px 0;}
+  nav button{ background:#00c4ff; border:none; padding:10px 16px; border-radius:8px; color:white; cursor:pointer; font-weight:600; transition:0.3s;}
+  nav button:hover{ background:#0099cc; transform:scale(1.05);}
+  nav button.active{ background:#0077aa; transform:scale(1.05);}
+  section{ display:none; padding:20px; max-width:900px; margin:20px auto; background:rgba(255,255,255,0.95); border-radius:12px; box-shadow:0 8px 20px rgba(0,0,0,0.1); transition: transform 0.4s, opacity 0.4s; transform:translateY(20px); opacity:0;}
+  section.active{ display:block; transform:translateY(0); opacity:1;}
+  .card{ background:#e0f7ff; padding:18px; margin:14px 0; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.05); transition: transform 0.3s, box-shadow 0.3s;}
+  .card:hover{ transform:translateY(-4px); box-shadow:0 8px 18px rgba(0,0,0,0.1);}
+  .hero-img{ width:100%; max-height:280px; object-fit:cover; border-radius:12px; margin:12px 0; transition:transform 0.3s;}
+  .hero-img:hover{ transform:scale(1.02);}
+  .btn{ padding:10px 16px; border-radius:8px; border:none; background:#00aaff; color:white; cursor:pointer; font-weight:600; margin:6px; transition:0.3s;}
+  .btn:hover{ background:#0077aa; transform:scale(1.05);}
+  .btn.alt{ background:#0077aa;}
+  .btn.alt:hover{ background:#005577;}
+  details{ margin:8px 0; cursor:pointer;}
+  details summary{ font-weight:600; font-size:1rem; }
+  details[open]{ background:#d0f0ff; padding:6px 10px; border-radius:6px;}
+  input[type=number]{ padding:6px 10px; border-radius:6px; border:1px solid #ddd; width:80px; transition:0.2s;}
+  input[type=number]:focus{ border-color:#00aaff; box-shadow:0 0 5px rgba(0,170,255,0.4);}
+  .meter{ height:20px; background:#ddd; border-radius:10px; margin-top:10px; overflow:hidden; }
+  .bar{ height:100%; width:0%; background:#00aaff; transition: width 0.6s; }
+  .question{ margin:14px 0; padding:12px; background:#d0f7ff; border-radius:8px; box-shadow:0 3px 8px rgba(0,0,0,0.05); transition:0.3s;}
+  .question:hover{ transform:translateY(-2px); box-shadow:0 6px 14px rgba(0,0,0,0.1);}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>¡Aguas con el Agua!</h1>
+  <p>Proyecto integrador — CBTis 142</p>
+</header>
+
+<nav>
+  <button class="tabBtn active" data-target="inicio">Inicio</button>
+  <button class="tabBtn" data-target="cuidado">Cómo cuidar el agua</button>
+  <button class="tabBtn" data-target="escenario">Escenario: En el baño</button>
+  <button class="tabBtn" data-target="test">Mini Test</button>
+  <button class="tabBtn" data-target="conclusion">Conclusión</button>
+</nav>
+
+<section id="inicio" class="active">
+  <h2>Introducción</h2>
+  <p>El agua es un recurso finito y esencial para la vida. Solo una pequeña parte es potable, por eso es crucial aprender a usarla de manera responsable. En este proyecto descubrirás prácticas cotidianas que ayudan a conservar el agua y a reducir el desperdicio.</p>
+  <div class="card">
+    <h3>Objetivos del proyecto</h3>
+    <ul>
+      <li>Generar conciencia sobre el uso responsable del agua en casa y escuela.</li>
+      <li>Proponer acciones concretas y fáciles de aplicar para el ahorro diario.</li>
+      <li>Registrar evidencia de tus acciones de forma segura, sin mostrar rostros.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="cuidado">
+  <h2>¿Cómo cuidar el agua?</h2>
+  <details><summary>1. Repara fugas y goteras</summary><p>Una gota por segundo desperdicia hasta 30 litros al día. Revisa grifos y conexiones. Reemplazar arandelas dañadas puede marcar gran diferencia.</p></details>
+  <details><summary>2. Usa recipientes y reutiliza</summary><p>Usa cubetas para lavar frutas, verduras o utensilios. Esta agua puede reutilizarse para riego o limpieza, fomentando hábitos sostenibles.</p></details>
+  <details><summary>3. Electrodomésticos eficientes</summary><p>Usa lavadoras y lavavajillas a carga completa y selecciona ciclos ECO. Reduce significativamente el consumo de agua y energía.</p></details>
+  <details><summary>4. Uso responsable del WC</summary><p>No uses el inodoro como basurero. Colocar botellas con arena en el tanque reduce el agua usada por descarga, ahorrando litros cada día.</p></details>
+  <div class="card">
+    <h3>Kit básico de ahorro</h3>
+    <ul>
+      <li>Sellador para grifos</li>
+      <li>Botellas PET para el tanque del WC</li>
+      <li>Regadera ahorradora</li>
+      <li>Baldes y recipientes para reutilizar agua</li>
+    </ul>
+  </div>
+</section>
+
+<section id="escenario">
+  <h2>Escenario: En el baño</h2>
+  <div class="card">
+    <h3>Acciones recomendadas</h3>
+    <ul>
+      <li>Duchas cortas: Limita a 5 minutos. Cada minuto extra puede consumir 10 litros por persona.</li>
+      <li>Cerrar la llave: Mientras te enjabonas o cepillas dientes para evitar desperdicio innecesario.</li>
+      <li>Revisar el WC: Usa colorante para detectar fugas y ahorrar litros innecesarios.</li>
+      <li>Botellas en el tanque: Reduce el volumen de descarga y ahorra agua diariamente.</li>
+      <li>Recolecta: Captura agua fría de la regadera y reutilízala para limpieza o riego.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Calculadora rápida</h3>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center">
+      <label>Personas: <input id="persons" type="number" value="3" min="1"></label>
+      <label>Minutos ahorrados: <input id="minsSaved" type="number" value="2" min="0" max="10"></label>
+      <label>Litros/min: <input id="litersPerMin" type="number" value="10" min="1"></label>
+      <button class="btn" id="calcSave">Calcular</button>
+    </div>
+    <div class="result" id="calcResult" style="margin-top:10px;font-weight:600"></div>
+    <div class="meter"><div class="bar" id="meterBar"></div></div>
+  </div>
+</section>
+
+<section id="test">
+  <h2>Mini Test (10 preguntas)</h2>
+  <p>Responde cuidadosamente para conocer tu nivel de compromiso con el cuidado del agua. La retroalimentación se mostrará al final.</p>
+  <div id="testContainer"></div>
+  <div style="text-align:center;margin-top:14px">
+    <button class="btn" id="startTest">Comenzar Test</button>
+    <button class="btn alt" id="finishTest" style="display:none">Terminar Test</button>
+  </div>
+  <div id="testResult" style="margin-top:16px;text-align:center;font-weight:700"></div>
+</section>
+
+<section id="conclusion">
+  <h2>Conclusión</h2>
+  <p>¡Cada acción cuenta! Pulsa el botón para comprometerte a mejorar tus hábitos y cuidar el agua.</p>
+  <div style="text-align:center; margin-top:12px">
+    <button class="btn" id="commitBtn">Me comprometo</button>
+  </div>
+  <div id="commitMessage" style="margin-top:16px; text-align:center; font-weight:600; color:#0077aa;"></div>
+</section>
+
+<footer style="text-align:center;margin:12px 0;color:#555">
+  © Proyecto "¡Aguas con el Agua!"
+</footer>
+
+<script>
+// Navegación
+const tabs=document.querySelectorAll('.tabBtn');
+const sections=document.querySelectorAll('section');
+tabs.forEach(tab=>tab.addEventListener('click',()=>{
+  tabs.forEach(t=>t.classList.remove('active'));
+  tab.classList.add('active');
+  sections.forEach(sec=>sec.classList.remove('active'));
+  document.getElementById(tab.dataset.target).classList.add('active');
+}));
+
+// Calculadora
+document.getElementById('calcSave').addEventListener('click',()=>{
+  const p=parseInt(document.getElementById('persons').value);
+  const m=parseInt(document.getElementById('minsSaved').value);
+  const l=parseInt(document.getElementById('litersPerMin').value);
+  const total=p*m*l;
+  document.getElementById('calcResult').textContent=`Has ahorrado aproximadamente ${total} litros. Cada litro cuenta para un futuro sostenible.`;
+  document.getElementById('meterBar').style.width=Math.min(total,100)+'%';
+});
+
+// Mini test sin respuestas visibles
+const testData=[
+  {q:"¿Cuánta agua puede desperdiciar una gota por segundo?",a:["10 litros","30 litros","50 litros"],correct:1,level:2},
+  {q:"¿Qué debes hacer mientras te enjabonas?",a:["Dejar la llave abierta","Cerrar la llave","Usar más jabón"],correct:1,level:1},
+  {q:"¿Qué reduce el consumo de agua en el inodoro?",a:["Botellas en el tanque","Tirar varias veces","Usar más agua"],correct:0,level:2},
+  {q:"¿Cada cuánto debes revisar fugas en casa?",a:["Mensual","Anual","Nunca"],correct:0,level:2},
+  {q:"¿Es recomendable reutilizar agua de lavadora?",a:["Sí","No","Depende"],correct:0,level:1},
+  {q:"¿Cargar lavadora a media carga es eficiente?",a:["Sí","No","Depende"],correct:1,level:2},
+  {q:"¿Qué acción ayuda a ahorrar agua al lavar platos?",a:["Usar cubeta","Dejar el chorro abierto","Solo jabón"],correct:0,level:1},
+  {q:"¿Las duchas largas consumen más agua?",a:["Sí","No","A veces"],correct:0,level:2},
+  {q:"¿Se puede ahorrar agua regando plantas con cubetas?",a:["Sí","No","Nunca"],correct:0,level:1},
+  {q:"¿Cerrar llaves mientras cepillas dientes ahorra agua?",a:["Sí","No","Solo a veces"],correct:0,level:1}
+];
+
+const testContainer=document.getElementById('testContainer');
+const startBtn=document.getElementById('startTest');
+const finishBtn=document.getElementById('finishTest');
+const testResult=document.getElementById('testResult');
+
+startBtn.addEventListener('click',()=>{
+  testContainer.innerHTML='';
+  testData.forEach((t,i)=>{
+    const div=document.createElement('div');
+    div.className='question';
+    div.innerHTML=`<p>${i+1}. ${t.q}</p>`+t.a.map((ans,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${ans}</label><br>`).join('');
+    testContainer.appendChild(div);
+  });
+  startBtn.style.display='none';
+  finishBtn.style.display='inline-block';
+  testResult.textContent='';
+});
+
+finishBtn.addEventListener('click',()=>{
+  let score=0, levelSum=0;
+  testData.forEach((t,i)=>{
+    const selected=document.querySelector(`input[name="q${i}"]:checked`);
+    if(selected){
+      if(parseInt(selected.value)===t.correct) score++;
+      levelSum += t.level;
+    }
+  });
+  let effortMsg="";
+  const effortPercent=Math.round((levelSum/(testData.length*2))*100);
+  if(effortPercent>=80) effortMsg="¡Excelente! Estás muy comprometido, sigue así y mejora cada día.";
+  else if(effortPercent>=50) effortMsg="Bien, pero aún puedes esforzarte más para cuidar el agua de manera consciente.";
+  else effortMsg="Debes informarte y aplicarte más, cada pequeño cambio cuenta.";
+  testResult.innerHTML=`<p>Tu puntaje: ${score} / ${testData.length}</p>
+  <p>Nivel de esfuerzo: ${levelSum} (${effortPercent}%) - ${effortMsg}</p>`;
+  finishBtn.style.display='none';
+  startBtn.style.display='inline-block';
+  window.userScore=score;
+  window.userLevel=levelSum;
+  window.effortMsg=effortMsg;
+});
+
+// Compromiso
+document.getElementById('commitBtn').addEventListener('click',()=>{
+  const score = window.userScore || 0;
+  const level = window.userLevel || 0;
+  const effortMsg = window.effortMsg || "";
+  let message="";
+  if(score>=9) message="¡Excelente! Has demostrado un compromiso alto y te comprometes a aplicar todos los hábitos de cuidado del agua en tu vida diaria.";
+  else if(score>=7) message="Muy bien. Has mostrado un buen nivel de compromiso y te comprometes a mejorar y aplicar varias acciones para cuidar el agua.";
+  else if(score>=5) message="Bien, pero necesitas reforzar tus hábitos. Te comprometes a aprender más y aplicar gradualmente acciones de cuidado del agua.";
+  else message="Necesitas conocer más sobre el uso responsable del agua. Te comprometes a informarte, educarte y cambiar tus hábitos para cuidar el agua.";
+  message += `<br>Tu nivel de compromiso calculado por el test: ${level}<br>${effortMsg}`;
+  document.getElementById('commitMessage').innerHTML=message;
+});
+</script>
+
+</body>
+</html>
